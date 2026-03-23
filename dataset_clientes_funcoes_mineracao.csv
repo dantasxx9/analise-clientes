@@ -1,0 +1,401 @@
+id_cliente,idade,cidade,segmento,categoria_produto,canal_compra,quantidade_compras,desconto_percentual,valor_total_gasto,avaliacao_cliente,tempo_entrega_dias,status_pedido,ticket_medio
+1,56,Porto Seguro,Regular,Eletrônicos,Aplicativo,15,8.33,871.87,5.0,6,Atrasado,58.12
+2,46,Itabuna,Premium,Esporte,Loja Física,11,25.54,3086.69,1.2,5,Cancelado,280.61
+3,32,Salvador,Regular,Roupas,Online,10,0.01,1847.35,1.0,10,Atrasado,184.74
+4,60,Ilhéus,Regular,Eletrônicos,Loja Física,3,0.53,4491.07,3.6,8,Cancelado,1497.02
+5,25,Porto Seguro,Premium,Casa,Loja Física,14,18.08,885.83,2.2,7,Entregue,63.27
+6,38,Vitória da Conquista,Empresarial,Beleza,Online,16,10.94,2559.9,2.0,7,Entregue,159.99
+7,56,Porto Seguro,Empresarial,Eletrônicos,Online,10,11.59,3010.66,2.2,6,Cancelado,301.07
+8,36,Ilhéus,Premium,Casa,Loja Física,10,16.93,215.25,2.0,3,Cancelado,21.52
+9,40,Ilhéus,Premium,Eletrônicos,Online,12,5.75,1850.28,1.1,19,Atrasado,154.19
+10,28,Porto Seguro,Premium,Beleza,Aplicativo,9,6.35,3676.54,4.9,15,Entregue,408.5
+11,28,Salvador,Premium,Beleza,Aplicativo,1,14.54,4110.87,1.9,4,Cancelado,4110.87
+12,41,Feira de Santana,Premium,Roupas,Online,5,22.63,1600.15,3.9,12,Entregue,320.03
+13,53,Ilhéus,Empresarial,Esporte,Loja Física,8,18.58,4003.04,4.1,6,Cancelado,500.38
+14,57,Porto Seguro,Empresarial,Eletrônicos,Online,11,8.92,4840.39,4.7,19,Entregue,440.04
+15,41,Porto Seguro,Premium,Eletrônicos,Online,12,12.91,4291.53,1.1,4,Atrasado,357.63
+16,20,Itabuna,Regular,Casa,Loja Física,1,5.12,632.34,4.5,15,Entregue,632.34
+17,39,Feira de Santana,Premium,Beleza,Loja Física,11,2.24,3711.67,3.1,9,Entregue,337.42
+18,19,Vitória da Conquista,Regular,Eletrônicos,Aplicativo,5,23.48,1632.35,3.5,5,Entregue,326.47
+19,41,Salvador,Premium,Beleza,Loja Física,15,7.96,4942.66,3.6,13,Entregue,329.51
+20,61,Vitória da Conquista,Premium,Eletrônicos,Aplicativo,5,5.33,2452.53,4.3,18,Entregue,490.51
+21,47,Feira de Santana,Empresarial,Roupas,Loja Física,12,20.75,656.05,2.3,5,Atrasado,54.67
+22,55,Feira de Santana,Regular,Esporte,Online,5,18.54,3639.67,3.9,16,Cancelado,727.93
+23,19,Feira de Santana,Regular,Eletrônicos,Aplicativo,17,19.0,1648.91,3.1,19,Entregue,96.99
+24,38,Vitória da Conquista,Empresarial,Beleza,Aplicativo,17,6.87,4985.54,4.2,14,Atrasado,293.27
+25,50,Feira de Santana,Empresarial,Roupas,Aplicativo,12,6.98,4899.92,5.0,16,Entregue,408.33
+26,29,Porto Seguro,Empresarial,Eletrônicos,Online,15,6.62,3297.86,1.8,15,Entregue,219.86
+27,39,Vitória da Conquista,Empresarial,Casa,Online,15,5.21,692.64,5.0,4,Cancelado,46.18
+28,61,Feira de Santana,Regular,Esporte,Online,6,19.67,3449.96,1.4,7,Entregue,574.99
+29,42,Porto Seguro,Regular,Eletrônicos,Online,12,25.44,510.5,1.0,16,Atrasado,42.54
+30,44,Itabuna,Premium,Roupas,Online,18,21.73,195.35,1.2,8,Atrasado,10.85
+31,59,Feira de Santana,Premium,Casa,Aplicativo,14,23.76,4123.64,2.4,17,Cancelado,294.55
+32,45,Vitória da Conquista,Empresarial,Roupas,Online,2,12.14,1088.28,3.5,16,Entregue,544.14
+33,33,Ilhéus,Empresarial,Roupas,Aplicativo,9,19.62,1926.18,1.3,10,Atrasado,214.02
+34,32,Feira de Santana,Empresarial,Casa,Online,5,10.63,4868.61,1.0,10,Entregue,973.72
+35,64,Ilhéus,Premium,Roupas,Loja Física,1,15.77,1717.36,4.7,2,Entregue,1717.36
+36,61,Porto Seguro,Premium,Casa,Aplicativo,3,14.45,1517.62,4.3,9,Entregue,505.87
+37,20,Itabuna,Premium,Eletrônicos,Loja Física,6,5.31,4595.13,4.2,17,Cancelado,765.86
+38,54,Salvador,Premium,Casa,Aplicativo,5,11.61,598.2,4.5,11,Entregue,119.64
+39,24,Itabuna,Premium,Casa,Loja Física,5,28.91,3809.93,3.8,10,Atrasado,761.99
+40,38,Feira de Santana,Premium,Esporte,Online,1,7.46,4940.92,1.4,17,Entregue,4940.92
+41,26,Ilhéus,Premium,Casa,Online,17,4.01,4511.42,2.6,4,Atrasado,265.38
+42,56,Ilhéus,Empresarial,Casa,Online,19,12.56,3275.76,3.9,16,Entregue,172.41
+43,35,Vitória da Conquista,Empresarial,Eletrônicos,Aplicativo,14,23.71,1604.6,2.1,15,Atrasado,114.61
+44,21,Ilhéus,Empresarial,Esporte,Loja Física,12,17.46,1308.89,3.7,5,Atrasado,109.07
+45,42,Vitória da Conquista,Empresarial,Beleza,Online,10,20.43,4105.31,1.1,6,Entregue,410.53
+46,31,Porto Seguro,Premium,Eletrônicos,Loja Física,18,5.69,4405.12,2.2,17,Entregue,244.73
+47,26,Salvador,Regular,Eletrônicos,Loja Física,11,18.57,2650.9,3.2,1,Atrasado,240.99
+48,43,Feira de Santana,Premium,Beleza,Online,2,9.71,1259.48,3.5,19,Cancelado,629.74
+49,19,Vitória da Conquista,Regular,Casa,Online,18,25.03,609.07,3.3,4,Entregue,33.84
+50,37,Salvador,Empresarial,Roupas,Loja Física,7,18.88,481.54,3.8,17,Cancelado,68.79
+51,45,Ilhéus,Premium,Esporte,Online,15,5.97,3609.43,1.0,9,Entregue,240.63
+52,64,Ilhéus,Empresarial,Roupas,Online,11,1.94,2129.59,1.4,2,Entregue,193.6
+53,24,Salvador,Premium,Beleza,Online,18,1.28,4531.53,4.5,8,Entregue,251.75
+54,61,Ilhéus,Empresarial,Eletrônicos,Aplicativo,12,11.14,3711.37,3.7,15,Entregue,309.28
+55,25,Porto Seguro,Regular,Eletrônicos,Loja Física,6,7.98,996.74,1.5,7,Cancelado,166.12
+56,64,Porto Seguro,Regular,Esporte,Loja Física,13,19.38,3088.2,4.4,6,Entregue,237.55
+57,52,Salvador,Regular,Eletrônicos,Aplicativo,16,14.98,2205.75,2.0,1,Atrasado,137.86
+58,31,Vitória da Conquista,Premium,Eletrônicos,Loja Física,18,7.98,2907.39,2.9,15,Atrasado,161.52
+59,34,Vitória da Conquista,Regular,Esporte,Online,10,4.48,3703.44,1.6,7,Cancelado,370.34
+60,53,Salvador,Premium,Esporte,Loja Física,8,3.82,4040.67,3.8,17,Entregue,505.08
+61,57,Vitória da Conquista,Regular,Beleza,Online,18,25.94,4226.5,3.7,2,Atrasado,234.81
+62,21,Vitória da Conquista,Regular,Eletrônicos,Aplicativo,1,7.3,1307.18,1.8,9,Cancelado,1307.18
+63,19,Porto Seguro,Premium,Eletrônicos,Online,8,19.55,204.02,4.5,9,Entregue,25.5
+64,23,Vitória da Conquista,Premium,Beleza,Loja Física,6,24.32,3709.51,2.6,13,Atrasado,618.25
+65,59,Itabuna,Regular,Casa,Loja Física,5,18.42,576.4,2.2,6,Atrasado,115.28
+66,21,Feira de Santana,Premium,Casa,Loja Física,15,25.79,1608.85,1.6,6,Cancelado,107.26
+67,46,Ilhéus,Regular,Casa,Aplicativo,15,11.77,68.89,2.1,3,Entregue,4.59
+68,35,Itabuna,Premium,Beleza,Aplicativo,2,28.69,3424.26,1.1,17,Entregue,1712.13
+69,43,Vitória da Conquista,Empresarial,Eletrônicos,Loja Física,1,3.99,877.3,3.3,17,Atrasado,877.3
+70,61,Porto Seguro,Empresarial,Beleza,Online,11,3.06,3293.65,4.4,12,Atrasado,299.42
+71,51,Salvador,Empresarial,Beleza,Aplicativo,10,19.76,4959.13,3.2,16,Atrasado,495.91
+72,27,Vitória da Conquista,Empresarial,Casa,Loja Física,18,28.28,409.72,1.9,15,Entregue,22.76
+73,53,Porto Seguro,Empresarial,Roupas,Loja Física,18,24.27,431.54,1.1,13,Cancelado,23.97
+74,31,Feira de Santana,Regular,Eletrônicos,Aplicativo,17,2.29,1734.88,1.9,1,Cancelado,102.05
+75,48,Vitória da Conquista,Empresarial,Casa,Aplicativo,8,8.38,4338.61,2.7,17,Entregue,542.33
+76,32,Salvador,Empresarial,Roupas,Aplicativo,15,27.91,1116.87,4.0,3,Cancelado,74.46
+77,25,Porto Seguro,Empresarial,Roupas,Online,8,7.59,1833.87,1.8,15,Atrasado,229.23
+78,31,Porto Seguro,Empresarial,Esporte,Online,17,23.44,389.1,3.9,4,Cancelado,22.89
+79,40,Porto Seguro,Premium,Eletrônicos,Loja Física,12,24.75,3827.62,4.5,4,Cancelado,318.97
+80,57,Feira de Santana,Regular,Roupas,Aplicativo,8,14.86,2071.12,2.8,18,Cancelado,258.89
+81,38,Vitória da Conquista,Empresarial,Casa,Online,14,11.59,3808.28,4.3,17,Atrasado,272.02
+82,33,Feira de Santana,Empresarial,Esporte,Aplicativo,4,13.5,4522.86,3.2,19,Entregue,1130.71
+83,62,Ilhéus,Empresarial,Eletrônicos,Loja Física,1,6.81,1202.18,3.5,11,Atrasado,1202.18
+84,35,Ilhéus,Regular,Beleza,Online,1,26.68,4046.61,3.1,3,Entregue,4046.61
+85,64,Vitória da Conquista,Premium,Casa,Online,19,13.52,342.51,2.9,8,Entregue,18.03
+86,41,Feira de Santana,Regular,Roupas,Online,16,26.47,4499.29,1.9,14,Entregue,281.21
+87,43,Salvador,Premium,Roupas,Loja Física,14,3.17,3271.3,2.2,1,Cancelado,233.66
+88,42,Porto Seguro,Empresarial,Casa,Aplicativo,16,29.65,4377.42,2.2,14,Cancelado,273.59
+89,62,Porto Seguro,Empresarial,Roupas,Online,5,13.3,50.93,3.3,2,Entregue,10.19
+90,58,Vitória da Conquista,Regular,Esporte,Loja Física,9,1.43,886.95,1.5,4,Entregue,98.55
+91,46,Ilhéus,Regular,Eletrônicos,Aplicativo,2,1.14,1979.31,4.7,19,Cancelado,989.66
+92,32,Ilhéus,Premium,Esporte,Loja Física,18,22.39,1928.54,3.9,6,Atrasado,107.14
+93,62,Porto Seguro,Premium,Roupas,Aplicativo,6,19.77,1172.32,2.6,1,Entregue,195.39
+94,18,Vitória da Conquista,Regular,Beleza,Loja Física,9,24.06,1938.98,1.6,17,Atrasado,215.44
+95,42,Feira de Santana,Premium,Eletrônicos,Aplicativo,1,3.16,687.8,4.5,8,Cancelado,687.8
+96,24,Ilhéus,Regular,Eletrônicos,Online,9,1.07,2093.17,4.3,19,Entregue,232.57
+97,26,Feira de Santana,Premium,Casa,Aplicativo,16,15.26,4021.65,3.9,1,Atrasado,251.35
+98,41,Ilhéus,Regular,Casa,Loja Física,13,11.63,2421.4,2.1,5,Atrasado,186.26
+99,18,Ilhéus,Regular,Beleza,Loja Física,9,13.86,139.1,2.6,16,Atrasado,15.46
+100,61,Itabuna,Regular,Eletrônicos,Aplicativo,13,29.75,2136.15,1.4,6,Cancelado,164.32
+101,25,Ilhéus,Premium,Beleza,Online,9,29.12,184.52,1.8,8,Cancelado,20.5
+102,41,Salvador,Premium,Casa,Online,11,28.27,4832.9,4.1,13,Atrasado,439.35
+103,28,Vitória da Conquista,Premium,Casa,Aplicativo,4,23.52,680.9,3.9,16,Atrasado,170.22
+104,34,Vitória da Conquista,Regular,Eletrônicos,Aplicativo,2,10.65,3553.06,3.4,3,Cancelado,1776.53
+105,25,Feira de Santana,Premium,Esporte,Loja Física,6,12.36,4865.24,4.6,19,Atrasado,810.87
+106,52,Ilhéus,Premium,Roupas,Online,14,16.49,4138.89,3.3,12,Atrasado,295.64
+107,52,Salvador,Regular,Casa,Aplicativo,4,24.92,3511.61,2.9,16,Cancelado,877.9
+108,50,Feira de Santana,Empresarial,Casa,Online,6,2.06,4205.33,2.4,11,Atrasado,700.89
+109,22,Itabuna,Regular,Esporte,Aplicativo,19,12.73,4909.9,4.8,10,Atrasado,258.42
+110,59,Feira de Santana,Premium,Esporte,Aplicativo,6,2.48,3125.66,1.3,4,Atrasado,520.94
+111,56,Feira de Santana,Regular,Beleza,Online,2,15.44,2817.96,4.7,12,Cancelado,1408.98
+112,58,Ilhéus,Empresarial,Beleza,Aplicativo,18,26.97,3159.78,4.3,2,Atrasado,175.54
+113,45,Itabuna,Regular,Roupas,Aplicativo,13,23.47,2686.75,1.5,19,Cancelado,206.67
+114,24,Feira de Santana,Premium,Roupas,Loja Física,9,6.84,3193.69,3.3,5,Cancelado,354.85
+115,26,Salvador,Empresarial,Eletrônicos,Aplicativo,19,29.28,2276.72,4.5,8,Entregue,119.83
+116,25,Salvador,Premium,Beleza,Aplicativo,13,20.02,1131.29,3.3,7,Entregue,87.02
+117,29,Vitória da Conquista,Empresarial,Casa,Aplicativo,11,0.31,645.22,4.6,14,Atrasado,58.66
+118,51,Itabuna,Empresarial,Beleza,Loja Física,1,7.66,388.29,4.8,3,Cancelado,388.29
+119,50,Itabuna,Regular,Casa,Online,7,7.82,1353.41,2.7,18,Entregue,193.34
+120,40,Vitória da Conquista,Regular,Esporte,Loja Física,15,2.08,278.31,2.5,16,Atrasado,18.55
+121,41,Feira de Santana,Premium,Beleza,Loja Física,1,28.79,2857.5,4.7,19,Entregue,2857.5
+122,54,Itabuna,Regular,Esporte,Online,12,14.35,1454.95,3.7,19,Entregue,121.25
+123,52,Salvador,Regular,Roupas,Loja Física,7,26.87,4131.45,1.5,18,Cancelado,590.21
+124,61,Salvador,Empresarial,Roupas,Online,15,9.67,417.49,1.2,16,Cancelado,27.83
+125,57,Ilhéus,Regular,Eletrônicos,Loja Física,19,3.76,1170.44,3.3,8,Entregue,61.6
+126,39,Itabuna,Empresarial,Beleza,Online,1,14.23,3664.72,4.7,1,Entregue,3664.72
+127,44,Feira de Santana,Empresarial,Esporte,Aplicativo,17,3.42,3014.1,4.4,17,Cancelado,177.3
+128,52,Vitória da Conquista,Empresarial,Casa,Loja Física,17,14.58,369.23,3.7,12,Atrasado,21.72
+129,18,Vitória da Conquista,Premium,Roupas,Loja Física,3,27.61,4392.34,1.6,11,Cancelado,1464.11
+130,52,Feira de Santana,Premium,Roupas,Loja Física,12,15.62,4392.45,2.0,5,Entregue,366.04
+131,54,Porto Seguro,Premium,Casa,Loja Física,6,18.49,1685.52,4.5,12,Atrasado,280.92
+132,64,Ilhéus,Empresarial,Esporte,Aplicativo,11,4.7,1735.01,1.7,17,Entregue,157.73
+133,31,Vitória da Conquista,Premium,Esporte,Loja Física,3,1.31,4945.69,2.1,6,Atrasado,1648.56
+134,20,Itabuna,Premium,Beleza,Aplicativo,8,3.32,3149.57,1.5,1,Entregue,393.7
+135,18,Ilhéus,Regular,Beleza,Aplicativo,14,17.96,2680.02,3.7,5,Atrasado,191.43
+136,22,Itabuna,Premium,Eletrônicos,Aplicativo,14,2.85,4198.85,4.8,14,Atrasado,299.92
+137,43,Salvador,Premium,Roupas,Aplicativo,10,11.28,1462.19,2.1,5,Entregue,146.22
+138,31,Ilhéus,Empresarial,Beleza,Online,2,16.5,2174.45,2.9,1,Atrasado,1087.22
+139,56,Vitória da Conquista,Empresarial,Esporte,Online,14,11.66,1375.49,3.5,18,Cancelado,98.25
+140,44,Ilhéus,Empresarial,Casa,Loja Física,9,4.91,3956.35,5.0,16,Entregue,439.59
+141,26,Ilhéus,Empresarial,Esporte,Online,3,8.21,2888.08,1.4,9,Cancelado,962.69
+142,32,Ilhéus,Empresarial,Roupas,Online,8,27.85,3311.18,3.0,19,Entregue,413.9
+143,32,Porto Seguro,Empresarial,Esporte,Loja Física,16,20.28,1298.92,2.5,5,Atrasado,81.18
+144,43,Ilhéus,Premium,Eletrônicos,Loja Física,2,14.88,1140.12,4.5,2,Atrasado,570.06
+145,59,Itabuna,Empresarial,Roupas,Loja Física,6,0.38,2467.45,2.9,15,Atrasado,411.24
+146,30,Salvador,Empresarial,Casa,Online,12,29.77,3700.95,1.4,7,Entregue,308.41
+147,49,Feira de Santana,Regular,Eletrônicos,Online,5,20.14,2649.94,3.5,4,Cancelado,529.99
+148,56,Ilhéus,Premium,Roupas,Loja Física,2,9.51,211.6,4.1,1,Cancelado,105.8
+149,49,Vitória da Conquista,Premium,Casa,Aplicativo,16,26.38,4349.33,1.0,13,Entregue,271.83
+150,21,Ilhéus,Premium,Eletrônicos,Loja Física,5,7.75,370.2,4.4,7,Entregue,74.04
+151,47,Vitória da Conquista,Empresarial,Eletrônicos,Aplicativo,15,16.32,4781.33,1.7,15,Cancelado,318.76
+152,54,Itabuna,Empresarial,Roupas,Aplicativo,12,19.08,174.45,3.2,14,Cancelado,14.54
+153,40,Vitória da Conquista,Empresarial,Beleza,Loja Física,4,6.63,3487.53,2.7,19,Cancelado,871.88
+154,56,Feira de Santana,Regular,Eletrônicos,Loja Física,15,29.35,456.92,3.9,18,Cancelado,30.46
+155,62,Salvador,Empresarial,Eletrônicos,Loja Física,11,22.45,4557.85,2.5,10,Entregue,414.35
+156,32,Vitória da Conquista,Regular,Casa,Online,16,16.73,2348.94,4.5,9,Entregue,146.81
+157,60,Vitória da Conquista,Premium,Esporte,Aplicativo,6,5.42,730.74,3.9,8,Atrasado,121.79
+158,46,Salvador,Empresarial,Roupas,Online,14,1.62,1737.04,3.6,10,Cancelado,124.07
+159,53,Feira de Santana,Regular,Roupas,Online,18,9.6,865.88,4.2,17,Atrasado,48.1
+160,30,Ilhéus,Regular,Beleza,Loja Física,12,22.6,894.38,4.0,2,Entregue,74.53
+161,49,Vitória da Conquista,Empresarial,Beleza,Online,11,8.08,4743.14,1.1,6,Entregue,431.19
+162,24,Salvador,Premium,Roupas,Loja Física,13,16.19,2253.97,2.6,5,Atrasado,173.38
+163,39,Itabuna,Premium,Beleza,Aplicativo,11,21.84,3954.57,4.7,9,Cancelado,359.51
+164,45,Salvador,Premium,Casa,Loja Física,16,3.24,3216.05,1.5,5,Cancelado,201.0
+165,19,Itabuna,Regular,Roupas,Online,15,20.56,3398.31,3.9,18,Cancelado,226.55
+166,59,Feira de Santana,Regular,Beleza,Online,15,2.76,701.88,4.9,9,Cancelado,46.79
+167,62,Ilhéus,Regular,Roupas,Loja Física,4,28.95,1209.21,1.2,17,Atrasado,302.3
+168,23,Salvador,Regular,Esporte,Loja Física,11,14.65,3944.41,3.7,17,Atrasado,358.58
+169,45,Porto Seguro,Premium,Eletrônicos,Online,19,4.52,4855.29,2.9,12,Entregue,255.54
+170,45,Vitória da Conquista,Empresarial,Roupas,Aplicativo,15,10.27,1350.24,3.3,7,Cancelado,90.02
+171,61,Feira de Santana,Regular,Eletrônicos,Aplicativo,4,12.4,1394.27,1.3,3,Cancelado,348.57
+172,61,Salvador,Regular,Beleza,Loja Física,13,22.75,2390.84,1.2,10,Cancelado,183.91
+173,37,Vitória da Conquista,Premium,Eletrônicos,Aplicativo,19,22.3,4920.01,3.7,2,Atrasado,258.95
+174,47,Salvador,Empresarial,Roupas,Online,2,18.36,1381.35,4.3,3,Cancelado,690.68
+175,28,Itabuna,Empresarial,Esporte,Loja Física,14,3.18,2064.51,4.1,16,Atrasado,147.46
+176,45,Salvador,Premium,Beleza,Online,4,4.55,4462.83,3.2,2,Cancelado,1115.71
+177,42,Porto Seguro,Premium,Roupas,Online,16,2.81,64.46,1.4,10,Cancelado,4.03
+178,56,Salvador,Empresarial,Beleza,Aplicativo,14,17.32,246.84,3.8,6,Entregue,17.63
+179,50,Salvador,Regular,Casa,Loja Física,15,26.31,3040.15,2.0,11,Cancelado,202.68
+180,18,Porto Seguro,Empresarial,Eletrônicos,Loja Física,3,13.01,4541.53,4.6,7,Cancelado,1513.84
+181,44,Feira de Santana,Premium,Casa,Aplicativo,8,4.83,1232.34,4.4,15,Entregue,154.04
+182,30,Salvador,Regular,Roupas,Online,16,16.74,2374.73,3.8,6,Atrasado,148.42
+183,58,Porto Seguro,Regular,Esporte,Online,10,24.35,2279.8,4.8,9,Atrasado,227.98
+184,20,Vitória da Conquista,Premium,Beleza,Online,4,22.25,2391.21,1.1,12,Cancelado,597.8
+185,56,Itabuna,Premium,Eletrônicos,Online,18,26.44,3131.47,3.9,19,Atrasado,173.97
+186,23,Itabuna,Premium,Beleza,Loja Física,2,8.34,2375.23,2.3,3,Cancelado,1187.62
+187,25,Salvador,Empresarial,Roupas,Loja Física,17,5.82,2264.97,4.6,15,Entregue,133.23
+188,44,Feira de Santana,Empresarial,Beleza,Aplicativo,13,26.39,2397.73,2.1,2,Entregue,184.44
+189,26,Feira de Santana,Regular,Eletrônicos,Aplicativo,4,19.73,2974.79,3.9,2,Cancelado,743.7
+190,54,Vitória da Conquista,Premium,Roupas,Loja Física,11,9.33,2708.19,4.5,3,Entregue,246.2
+191,50,Salvador,Regular,Beleza,Loja Física,7,22.27,4277.97,1.2,6,Entregue,611.14
+192,59,Itabuna,Regular,Esporte,Online,12,24.45,295.01,2.6,15,Cancelado,24.58
+193,61,Feira de Santana,Regular,Roupas,Online,10,18.45,4174.92,4.0,10,Cancelado,417.49
+194,41,Salvador,Regular,Roupas,Aplicativo,7,20.64,4227.43,2.8,9,Entregue,603.92
+195,32,Feira de Santana,Premium,Esporte,Loja Física,13,11.26,1460.29,2.1,1,Atrasado,112.33
+196,49,Porto Seguro,Regular,Casa,Aplicativo,7,16.16,2341.12,1.9,16,Atrasado,334.45
+197,49,Feira de Santana,Premium,Eletrônicos,Loja Física,17,15.72,2220.77,1.5,6,Cancelado,130.63
+198,41,Itabuna,Premium,Casa,Online,10,25.44,1131.62,4.4,9,Cancelado,113.16
+199,58,Ilhéus,Empresarial,Beleza,Aplicativo,10,25.2,2014.14,3.3,4,Atrasado,201.41
+200,29,Vitória da Conquista,Premium,Esporte,Aplicativo,4,24.98,269.72,1.3,2,Entregue,67.43
+201,56,Vitória da Conquista,Empresarial,Casa,Loja Física,4,0.33,1425.22,2.5,4,Atrasado,356.3
+202,19,Itabuna,Premium,Roupas,Online,7,22.49,4092.58,2.5,1,Atrasado,584.65
+203,20,Feira de Santana,Premium,Beleza,Aplicativo,1,22.76,1458.58,1.7,19,Atrasado,1458.58
+204,54,Salvador,Premium,Beleza,Online,12,20.35,4100.12,2.7,10,Atrasado,341.68
+205,34,Feira de Santana,Empresarial,Casa,Aplicativo,13,22.69,2681.42,2.3,15,Cancelado,206.26
+206,19,Itabuna,Empresarial,Casa,Online,10,25.26,4405.32,2.4,19,Cancelado,440.53
+207,19,Vitória da Conquista,Regular,Esporte,Loja Física,15,14.11,2895.16,4.0,16,Entregue,193.01
+208,45,Feira de Santana,Empresarial,Eletrônicos,Aplicativo,13,15.06,196.86,1.9,4,Entregue,15.14
+209,40,Vitória da Conquista,Empresarial,Casa,Aplicativo,9,3.74,3393.33,3.6,2,Entregue,377.04
+210,54,Salvador,Empresarial,Casa,Online,9,11.56,272.03,3.3,13,Entregue,30.23
+211,49,Vitória da Conquista,Empresarial,Roupas,Online,15,19.3,2280.46,3.3,1,Atrasado,152.03
+212,50,Vitória da Conquista,Regular,Beleza,Aplicativo,10,23.41,4650.66,3.7,17,Cancelado,465.07
+213,18,Ilhéus,Empresarial,Eletrônicos,Loja Física,10,6.52,867.76,3.2,13,Cancelado,86.78
+214,36,Ilhéus,Premium,Roupas,Online,8,4.13,1979.87,4.5,4,Entregue,247.48
+215,19,Porto Seguro,Premium,Esporte,Online,16,19.89,3662.81,3.7,7,Entregue,228.93
+216,61,Ilhéus,Empresarial,Esporte,Online,17,0.06,4417.18,3.2,17,Atrasado,259.83
+217,43,Vitória da Conquista,Empresarial,Casa,Aplicativo,5,5.35,3371.17,4.3,9,Atrasado,674.23
+218,49,Itabuna,Premium,Casa,Aplicativo,4,0.87,1327.96,3.4,4,Entregue,331.99
+219,23,Vitória da Conquista,Premium,Esporte,Aplicativo,18,5.01,3389.31,2.2,19,Cancelado,188.3
+220,49,Itabuna,Regular,Casa,Aplicativo,19,5.44,1518.8,1.8,1,Cancelado,79.94
+221,21,Itabuna,Premium,Eletrônicos,Loja Física,4,11.63,3606.22,1.6,10,Cancelado,901.56
+222,28,Ilhéus,Premium,Casa,Loja Física,7,12.07,4772.46,4.6,4,Entregue,681.78
+223,34,Feira de Santana,Empresarial,Beleza,Aplicativo,10,26.23,3620.9,3.8,9,Cancelado,362.09
+224,55,Salvador,Premium,Casa,Loja Física,18,15.3,4321.26,4.7,13,Atrasado,240.07
+225,41,Ilhéus,Regular,Roupas,Online,19,21.7,60.41,3.4,14,Atrasado,3.18
+226,22,Ilhéus,Premium,Eletrônicos,Online,4,3.12,3601.98,2.9,10,Entregue,900.5
+227,51,Feira de Santana,Empresarial,Roupas,Online,10,6.76,4156.46,1.2,6,Atrasado,415.65
+228,23,Salvador,Empresarial,Roupas,Aplicativo,1,21.09,250.77,3.7,16,Entregue,250.77
+229,39,Vitória da Conquista,Premium,Beleza,Online,18,1.58,4364.41,3.3,6,Cancelado,242.47
+230,28,Porto Seguro,Empresarial,Eletrônicos,Loja Física,5,14.6,1320.64,5.0,17,Cancelado,264.13
+231,33,Porto Seguro,Regular,Eletrônicos,Aplicativo,15,17.98,3343.2,2.0,10,Cancelado,222.88
+232,50,Vitória da Conquista,Regular,Eletrônicos,Loja Física,17,18.06,4011.76,3.1,18,Atrasado,235.99
+233,26,Ilhéus,Premium,Eletrônicos,Online,3,0.69,3330.19,3.6,18,Entregue,1110.06
+234,23,Salvador,Premium,Eletrônicos,Online,12,9.66,506.81,3.6,3,Cancelado,42.23
+235,33,Ilhéus,Premium,Beleza,Online,2,19.09,3001.79,3.2,15,Entregue,1500.9
+236,46,Itabuna,Empresarial,Casa,Aplicativo,1,4.47,2770.44,4.1,15,Cancelado,2770.44
+237,20,Ilhéus,Regular,Roupas,Loja Física,17,20.86,4506.59,1.8,4,Atrasado,265.09
+238,37,Ilhéus,Regular,Eletrônicos,Aplicativo,16,22.38,2050.99,3.9,9,Atrasado,128.19
+239,53,Vitória da Conquista,Empresarial,Casa,Aplicativo,5,29.46,1639.35,3.5,19,Entregue,327.87
+240,36,Vitória da Conquista,Regular,Casa,Online,15,6.3,3761.76,4.6,17,Atrasado,250.78
+241,43,Vitória da Conquista,Premium,Roupas,Aplicativo,3,24.75,2092.74,4.4,11,Atrasado,697.58
+242,20,Porto Seguro,Premium,Beleza,Aplicativo,7,15.61,3248.18,2.3,9,Entregue,464.03
+243,36,Itabuna,Premium,Esporte,Online,11,11.2,3249.93,2.1,10,Cancelado,295.45
+244,37,Vitória da Conquista,Regular,Esporte,Aplicativo,10,3.67,4445.79,4.9,18,Atrasado,444.58
+245,49,Salvador,Premium,Casa,Online,9,22.07,3013.53,3.1,13,Entregue,334.84
+246,24,Porto Seguro,Empresarial,Roupas,Online,14,7.08,2535.66,4.6,8,Atrasado,181.12
+247,58,Feira de Santana,Empresarial,Esporte,Online,13,11.14,737.41,1.7,7,Atrasado,56.72
+248,50,Salvador,Regular,Casa,Online,2,1.88,622.9,3.6,17,Atrasado,311.45
+249,57,Salvador,Empresarial,Beleza,Aplicativo,3,24.04,813.89,4.2,15,Atrasado,271.3
+250,56,Vitória da Conquista,Empresarial,Esporte,Online,7,23.0,900.65,4.8,15,Entregue,128.66
+251,35,Feira de Santana,Regular,Casa,Online,18,22.01,3207.49,2.3,1,Entregue,178.19
+252,57,Feira de Santana,Premium,Casa,Aplicativo,3,8.98,3717.86,3.9,14,Entregue,1239.29
+253,18,Porto Seguro,Premium,Eletrônicos,Aplicativo,10,5.2,2673.46,3.2,5,Atrasado,267.35
+254,28,Feira de Santana,Premium,Beleza,Loja Física,7,19.13,4153.64,1.2,11,Atrasado,593.38
+255,45,Itabuna,Regular,Eletrônicos,Aplicativo,9,14.88,4956.75,3.8,16,Atrasado,550.75
+256,42,Vitória da Conquista,Empresarial,Roupas,Aplicativo,17,5.35,4109.06,3.8,2,Entregue,241.71
+257,40,Feira de Santana,Premium,Eletrônicos,Loja Física,11,20.58,3489.67,4.7,8,Atrasado,317.24
+258,48,Porto Seguro,Premium,Eletrônicos,Aplicativo,7,29.73,2685.84,3.0,11,Cancelado,383.69
+259,47,Itabuna,Regular,Esporte,Aplicativo,14,22.42,2271.82,1.9,18,Atrasado,162.27
+260,59,Ilhéus,Premium,Casa,Aplicativo,19,22.2,467.74,1.2,3,Cancelado,24.62
+261,52,Ilhéus,Regular,Beleza,Aplicativo,4,28.51,2026.88,2.7,1,Atrasado,506.72
+262,24,Itabuna,Empresarial,Eletrônicos,Loja Física,6,6.09,4555.17,2.2,11,Entregue,759.2
+263,33,Porto Seguro,Regular,Beleza,Aplicativo,10,16.97,4049.71,4.0,16,Atrasado,404.97
+264,43,Itabuna,Regular,Eletrônicos,Aplicativo,7,29.39,1119.45,2.4,18,Cancelado,159.92
+265,19,Vitória da Conquista,Regular,Roupas,Loja Física,13,4.96,2359.71,4.8,16,Cancelado,181.52
+266,18,Vitória da Conquista,Regular,Eletrônicos,Online,14,21.01,4092.78,4.8,10,Atrasado,292.34
+267,29,Ilhéus,Empresarial,Esporte,Loja Física,4,17.57,383.55,3.5,18,Cancelado,95.89
+268,22,Feira de Santana,Empresarial,Casa,Online,8,17.59,1967.59,4.7,6,Cancelado,245.95
+269,54,Porto Seguro,Premium,Roupas,Loja Física,5,20.93,4266.61,4.0,19,Entregue,853.32
+270,49,Ilhéus,Empresarial,Eletrônicos,Loja Física,1,27.89,2049.29,3.2,4,Atrasado,2049.29
+271,26,Feira de Santana,Empresarial,Beleza,Aplicativo,4,23.48,434.19,1.7,13,Atrasado,108.55
+272,58,Feira de Santana,Premium,Roupas,Online,3,1.68,2735.55,2.8,14,Atrasado,911.85
+273,52,Vitória da Conquista,Empresarial,Roupas,Aplicativo,9,25.58,4315.63,3.2,3,Cancelado,479.51
+274,36,Salvador,Regular,Eletrônicos,Online,8,6.77,2971.91,4.5,10,Atrasado,371.49
+275,33,Salvador,Regular,Roupas,Loja Física,1,11.31,1170.08,2.9,6,Atrasado,1170.08
+276,20,Itabuna,Premium,Beleza,Loja Física,6,13.85,1951.99,4.6,1,Entregue,325.33
+277,37,Vitória da Conquista,Premium,Roupas,Online,9,14.43,2278.11,3.7,14,Entregue,253.12
+278,41,Feira de Santana,Premium,Beleza,Aplicativo,7,13.06,2917.37,1.5,8,Entregue,416.77
+279,50,Porto Seguro,Regular,Eletrônicos,Aplicativo,4,28.12,3808.79,5.0,19,Cancelado,952.2
+280,41,Salvador,Empresarial,Casa,Aplicativo,13,21.18,539.42,3.1,14,Atrasado,41.49
+281,28,Feira de Santana,Regular,Roupas,Aplicativo,17,18.94,4453.78,2.6,10,Entregue,261.99
+282,25,Salvador,Premium,Casa,Loja Física,2,1.5,110.93,3.6,17,Entregue,55.46
+283,53,Salvador,Empresarial,Beleza,Loja Física,5,27.12,1881.76,1.4,9,Entregue,376.35
+284,55,Salvador,Empresarial,Roupas,Loja Física,12,27.28,185.73,3.5,6,Atrasado,15.48
+285,57,Porto Seguro,Regular,Esporte,Loja Física,8,23.41,1995.22,3.0,11,Atrasado,249.4
+286,37,Vitória da Conquista,Premium,Casa,Loja Física,6,0.21,2652.77,2.6,7,Atrasado,442.13
+287,52,Porto Seguro,Regular,Roupas,Aplicativo,8,1.72,2582.82,4.8,17,Cancelado,322.85
+288,42,Ilhéus,Empresarial,Casa,Aplicativo,18,6.76,869.86,3.1,1,Cancelado,48.33
+289,52,Feira de Santana,Regular,Roupas,Aplicativo,3,3.94,3246.42,1.9,5,Entregue,1082.14
+290,42,Vitória da Conquista,Regular,Eletrônicos,Aplicativo,12,11.97,271.65,2.8,9,Atrasado,22.64
+291,46,Vitória da Conquista,Premium,Casa,Loja Física,3,27.68,3821.44,4.7,18,Entregue,1273.81
+292,35,Vitória da Conquista,Premium,Esporte,Loja Física,6,14.16,4735.89,1.7,2,Atrasado,789.32
+293,63,Vitória da Conquista,Empresarial,Esporte,Loja Física,2,0.4,1731.86,1.9,11,Atrasado,865.93
+294,35,Porto Seguro,Regular,Beleza,Online,12,8.48,2610.33,1.1,6,Atrasado,217.53
+295,19,Vitória da Conquista,Regular,Roupas,Aplicativo,2,1.34,1925.61,1.1,8,Cancelado,962.8
+296,52,Itabuna,Regular,Casa,Aplicativo,6,1.09,83.22,4.3,4,Cancelado,13.87
+297,33,Feira de Santana,Empresarial,Beleza,Loja Física,17,8.27,1960.08,3.9,18,Atrasado,115.3
+298,58,Vitória da Conquista,Empresarial,Casa,Aplicativo,3,8.27,3969.02,2.4,11,Entregue,1323.01
+299,53,Feira de Santana,Premium,Roupas,Aplicativo,2,23.61,3000.14,3.8,5,Atrasado,1500.07
+300,50,Itabuna,Premium,Esporte,Loja Física,8,29.25,551.24,2.6,15,Atrasado,68.9
+301,21,Itabuna,Premium,Eletrônicos,Online,12,11.14,4243.34,4.8,18,Entregue,353.61
+302,50,Feira de Santana,Regular,Esporte,Online,4,12.87,2678.87,4.9,2,Atrasado,669.72
+303,31,Salvador,Regular,Beleza,Online,5,25.34,4216.53,2.6,11,Entregue,843.31
+304,38,Ilhéus,Premium,Eletrônicos,Loja Física,13,8.04,2922.1,4.4,13,Cancelado,224.78
+305,37,Salvador,Regular,Beleza,Aplicativo,15,4.69,2820.46,4.1,4,Cancelado,188.03
+306,25,Salvador,Premium,Roupas,Loja Física,16,25.59,571.03,2.2,7,Entregue,35.69
+307,24,Porto Seguro,Empresarial,Eletrônicos,Loja Física,10,1.4,878.43,1.9,11,Cancelado,87.84
+308,20,Salvador,Premium,Beleza,Aplicativo,16,18.59,4861.53,2.8,4,Cancelado,303.85
+309,34,Vitória da Conquista,Empresarial,Roupas,Online,12,16.86,1181.01,4.1,15,Entregue,98.42
+310,50,Porto Seguro,Regular,Esporte,Online,17,10.38,4888.39,4.8,1,Cancelado,287.55
+311,29,Porto Seguro,Premium,Roupas,Loja Física,16,9.46,2682.97,4.1,3,Atrasado,167.69
+312,39,Itabuna,Regular,Casa,Online,12,23.16,722.16,4.4,14,Atrasado,60.18
+313,39,Salvador,Empresarial,Roupas,Loja Física,8,2.59,541.55,3.4,6,Entregue,67.69
+314,63,Itabuna,Empresarial,Roupas,Loja Física,3,7.1,1083.88,4.3,18,Cancelado,361.29
+315,47,Feira de Santana,Empresarial,Casa,Aplicativo,16,21.97,4631.9,4.1,1,Atrasado,289.49
+316,55,Ilhéus,Regular,Beleza,Aplicativo,13,16.45,2100.04,2.5,6,Atrasado,161.54
+317,55,Porto Seguro,Regular,Beleza,Aplicativo,19,3.84,2007.4,3.2,6,Cancelado,105.65
+318,62,Feira de Santana,Regular,Roupas,Loja Física,8,26.46,1600.37,4.2,16,Cancelado,200.05
+319,25,Feira de Santana,Regular,Casa,Aplicativo,5,11.8,777.96,1.2,5,Atrasado,155.59
+320,44,Vitória da Conquista,Empresarial,Casa,Online,8,24.84,2464.86,4.2,17,Atrasado,308.11
+321,44,Ilhéus,Empresarial,Esporte,Online,12,23.63,693.74,1.7,10,Entregue,57.81
+322,51,Feira de Santana,Premium,Beleza,Loja Física,1,18.73,4185.63,3.1,18,Entregue,4185.63
+323,38,Feira de Santana,Premium,Eletrônicos,Loja Física,6,14.83,1883.47,4.2,7,Atrasado,313.91
+324,47,Ilhéus,Regular,Beleza,Aplicativo,18,29.39,1905.28,2.0,3,Entregue,105.85
+325,50,Ilhéus,Empresarial,Beleza,Loja Física,8,4.35,2396.33,2.0,13,Atrasado,299.54
+326,45,Feira de Santana,Empresarial,Esporte,Loja Física,7,21.75,2248.43,2.6,15,Atrasado,321.2
+327,64,Ilhéus,Empresarial,Eletrônicos,Online,1,5.74,4974.55,4.6,19,Entregue,4974.55
+328,50,Feira de Santana,Premium,Esporte,Online,16,10.15,2749.64,1.0,3,Entregue,171.85
+329,22,Feira de Santana,Premium,Eletrônicos,Aplicativo,12,9.26,486.6,4.6,4,Cancelado,40.55
+330,36,Vitória da Conquista,Empresarial,Roupas,Loja Física,6,28.41,3054.04,1.6,5,Cancelado,509.01
+331,21,Salvador,Empresarial,Eletrônicos,Loja Física,2,29.02,800.34,5.0,1,Cancelado,400.17
+332,52,Feira de Santana,Empresarial,Esporte,Online,14,5.49,203.14,4.8,4,Atrasado,14.51
+333,34,Itabuna,Premium,Beleza,Loja Física,4,0.66,4855.17,3.0,12,Entregue,1213.79
+334,61,Porto Seguro,Empresarial,Eletrônicos,Online,1,21.6,3879.02,3.1,10,Atrasado,3879.02
+335,45,Salvador,Empresarial,Eletrônicos,Aplicativo,18,12.54,4901.54,2.9,13,Entregue,272.31
+336,47,Salvador,Regular,Casa,Online,13,2.67,2415.5,3.5,14,Atrasado,185.81
+337,46,Salvador,Regular,Beleza,Loja Física,2,20.51,2684.67,1.4,5,Cancelado,1342.34
+338,63,Vitória da Conquista,Premium,Roupas,Aplicativo,9,16.35,883.27,1.1,4,Cancelado,98.14
+339,23,Feira de Santana,Empresarial,Esporte,Online,2,29.42,1272.19,1.2,14,Cancelado,636.1
+340,52,Vitória da Conquista,Empresarial,Roupas,Online,9,6.82,4200.82,2.8,10,Atrasado,466.76
+341,58,Feira de Santana,Regular,Beleza,Aplicativo,1,12.12,1813.12,2.1,17,Entregue,1813.12
+342,54,Vitória da Conquista,Premium,Eletrônicos,Aplicativo,11,16.28,4142.73,3.5,10,Entregue,376.61
+343,41,Vitória da Conquista,Regular,Eletrônicos,Online,3,23.75,3559.62,5.0,7,Cancelado,1186.54
+344,46,Porto Seguro,Regular,Beleza,Loja Física,4,16.47,927.0,2.5,16,Cancelado,231.75
+345,63,Itabuna,Regular,Eletrônicos,Online,18,18.39,2561.86,3.3,1,Cancelado,142.33
+346,48,Vitória da Conquista,Regular,Eletrônicos,Aplicativo,6,6.78,3403.07,2.7,17,Cancelado,567.18
+347,52,Porto Seguro,Empresarial,Eletrônicos,Online,3,25.41,1213.43,4.4,9,Entregue,404.48
+348,50,Ilhéus,Empresarial,Esporte,Aplicativo,11,12.86,4161.91,4.6,6,Atrasado,378.36
+349,38,Itabuna,Regular,Esporte,Aplicativo,15,4.23,2746.9,4.5,19,Atrasado,183.13
+350,49,Vitória da Conquista,Premium,Casa,Loja Física,5,19.93,867.95,4.9,13,Atrasado,173.59
+351,40,Salvador,Premium,Roupas,Aplicativo,10,6.48,2935.77,1.1,3,Atrasado,293.58
+352,50,Ilhéus,Premium,Beleza,Aplicativo,12,2.93,4998.58,4.4,7,Cancelado,416.55
+353,20,Ilhéus,Premium,Beleza,Loja Física,15,25.86,795.08,4.0,9,Cancelado,53.01
+354,35,Porto Seguro,Regular,Beleza,Aplicativo,17,13.8,4092.95,1.9,5,Cancelado,240.76
+355,42,Ilhéus,Empresarial,Casa,Loja Física,10,22.48,1076.18,4.8,10,Atrasado,107.62
+356,59,Itabuna,Premium,Esporte,Loja Física,6,8.72,3922.82,1.6,17,Cancelado,653.8
+357,48,Vitória da Conquista,Regular,Casa,Aplicativo,18,23.61,3686.16,3.7,12,Cancelado,204.79
+358,20,Vitória da Conquista,Premium,Beleza,Aplicativo,13,3.36,1537.42,1.9,16,Entregue,118.26
+359,57,Salvador,Premium,Roupas,Online,3,10.68,1662.82,2.7,3,Entregue,554.27
+360,63,Porto Seguro,Regular,Eletrônicos,Loja Física,10,29.34,3972.98,3.9,9,Cancelado,397.3
+361,41,Salvador,Empresarial,Esporte,Online,14,23.82,2334.16,3.3,15,Entregue,166.73
+362,49,Ilhéus,Empresarial,Esporte,Aplicativo,6,14.92,3667.55,2.7,5,Entregue,611.26
+363,64,Salvador,Regular,Casa,Online,3,10.19,782.52,2.3,13,Cancelado,260.84
+364,39,Itabuna,Empresarial,Esporte,Loja Física,16,26.16,4270.16,4.4,14,Cancelado,266.88
+365,40,Vitória da Conquista,Regular,Beleza,Online,7,16.35,3568.88,1.6,15,Cancelado,509.84
+366,19,Ilhéus,Regular,Beleza,Loja Física,14,22.75,4539.37,2.7,16,Cancelado,324.24
+367,44,Salvador,Regular,Casa,Aplicativo,9,22.62,705.24,4.6,13,Atrasado,78.36
+368,59,Porto Seguro,Empresarial,Beleza,Aplicativo,15,0.54,2985.42,4.4,17,Atrasado,199.03
+369,19,Itabuna,Regular,Roupas,Loja Física,3,3.79,3015.65,2.6,8,Cancelado,1005.22
+370,43,Itabuna,Premium,Casa,Aplicativo,2,19.79,1799.63,4.1,2,Entregue,899.82
+371,34,Salvador,Empresarial,Roupas,Aplicativo,2,4.85,2319.41,4.3,5,Cancelado,1159.7
+372,57,Vitória da Conquista,Empresarial,Eletrônicos,Aplicativo,3,7.66,238.01,4.6,6,Cancelado,79.34
+373,50,Salvador,Empresarial,Roupas,Aplicativo,18,28.4,3742.01,3.2,12,Entregue,207.89
+374,26,Ilhéus,Empresarial,Eletrônicos,Loja Física,14,16.81,2769.15,1.8,18,Atrasado,197.8
+375,60,Salvador,Premium,Eletrônicos,Online,18,22.52,335.82,2.0,1,Cancelado,18.66
+376,56,Itabuna,Empresarial,Roupas,Online,10,16.74,3419.74,2.2,17,Cancelado,341.97
+377,46,Salvador,Empresarial,Casa,Aplicativo,2,16.58,2360.57,3.4,11,Atrasado,1180.29
+378,59,Vitória da Conquista,Regular,Beleza,Online,1,2.82,220.58,1.1,10,Atrasado,220.58
+379,43,Porto Seguro,Empresarial,Beleza,Online,4,10.31,4849.56,3.5,19,Entregue,1212.39
+380,52,Feira de Santana,Premium,Eletrônicos,Aplicativo,14,8.47,4748.11,2.5,14,Atrasado,339.15
+381,42,Salvador,Premium,Eletrônicos,Aplicativo,1,11.72,2588.87,2.2,10,Atrasado,2588.87
+382,41,Vitória da Conquista,Premium,Casa,Online,14,23.95,513.68,4.5,15,Atrasado,36.69
+383,30,Vitória da Conquista,Premium,Esporte,Loja Física,16,11.16,3785.38,2.8,19,Entregue,236.59
+384,24,Porto Seguro,Empresarial,Roupas,Aplicativo,14,13.55,2485.06,1.4,4,Atrasado,177.5
+385,53,Itabuna,Empresarial,Eletrônicos,Loja Física,3,11.92,1547.12,4.3,2,Atrasado,515.71
+386,62,Vitória da Conquista,Premium,Beleza,Online,3,2.8,2482.52,1.2,9,Entregue,827.51
+387,37,Vitória da Conquista,Premium,Casa,Aplicativo,9,13.23,2636.1,3.9,10,Atrasado,292.9
+388,18,Vitória da Conquista,Empresarial,Roupas,Loja Física,6,5.87,2835.42,4.1,11,Atrasado,472.57
+389,25,Vitória da Conquista,Premium,Casa,Aplicativo,13,5.6,2234.06,2.4,14,Entregue,171.85
+390,63,Ilhéus,Regular,Roupas,Online,2,2.82,3048.49,4.3,7,Cancelado,1524.24
+391,33,Ilhéus,Premium,Roupas,Loja Física,8,10.7,4597.74,3.1,15,Entregue,574.72
+392,31,Itabuna,Premium,Eletrônicos,Online,2,22.72,1843.23,2.9,19,Atrasado,921.62
+393,29,Salvador,Regular,Casa,Online,4,8.29,3642.3,1.2,15,Atrasado,910.58
+394,40,Vitória da Conquista,Regular,Casa,Aplicativo,15,9.37,4477.54,2.2,8,Atrasado,298.5
+395,32,Porto Seguro,Empresarial,Beleza,Loja Física,4,19.28,2307.1,4.7,11,Entregue,576.78
+396,45,Salvador,Empresarial,Beleza,Online,13,5.88,2245.11,2.6,9,Atrasado,172.7
+397,51,Porto Seguro,Regular,Eletrônicos,Online,12,26.91,3030.48,3.2,15,Atrasado,252.54
+398,19,Salvador,Regular,Eletrônicos,Loja Física,13,15.61,2977.46,3.1,1,Entregue,229.04
+399,49,Itabuna,Empresarial,Esporte,Online,14,13.43,4042.62,3.4,1,Cancelado,288.76
+400,40,Vitória da Conquista,Premium,Beleza,Online,18,16.73,2408.59,1.2,19,Cancelado,133.81
